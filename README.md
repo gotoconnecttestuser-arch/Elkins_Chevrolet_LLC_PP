@@ -26,6 +26,18 @@ We may share information with service providers that help us operate our busines
 
 **Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent records will not be shared with any third parties, except as necessary to provide the messaging service, including with service providers that help deliver messages.**
 
+## Contact Information
+If you have questions about this policy or our SMS practices, you may contact us using our direct phone number, email address, or mailing address listed on this website.
+
+## Data Use and Transfers
+
+Consumer data will not be transferred to external organizations except when strictly necessary to provide the SMS service or comply with law.
+Your data will not be sold or shared for unrelated purposes.
+Safeguards for Personal Information
+
+We maintain safeguards designed to protect personal information from unauthorized access, use, or disclosure.
+Any service providers involved in delivering the SMS service are required to safeguard personal information and use it only for permitted purposes.
+
 ## Your messaging choices
 
 You can opt out of text messages at any time by replying **STOP** to a message from us. You may receive a final confirmation message. For assistance, reply **HELP** or contact us using the information below.
